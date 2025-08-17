@@ -1,0 +1,308 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+    margin: 0;
+    padding: 0;
+}
+.container {
+    background: #fff;
+    max-width: 700px;
+    margin: 40px auto;
+    padding: 30px 20px;
+    margin-top: 70px;
+    box-shadow: 10px 10px 10px 10px rgba(0,0,0,0.1);
+    border-radius: 20px;
+    border: 1px dotted gray;
+}
+h1 {
+    text-align: center;
+    color: #333;
+}
+.semester-input {
+    margin-bottom: 20px;
+    text-align: center;
+}
+.grade-input {
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.grade-input label {
+    min-width: 110px;
+}
+.grade-input input[type="text"] {
+    width: 180px;
+    padding: 5px;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+}
+.grade-input input[type="number"] {
+    width: 60px;
+    padding: 5px;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+}
+.grade-input select {
+    padding: 5px;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+}
+button {
+    margin: 5px 2px;
+    padding: 8px 16px;
+    border: none;
+    border-radius: 4px;
+    background: #0078d7;
+    color: #fff;
+    cursor: pointer;
+    font-size: 1em;
+    margin-left: 300px;
+    margin-top: 50px;
+}
+button:hover {
+    background: #005fa3;
+}
+#refreshBtn {
+    background: #e81123;
+    margin-left: 600px;
+
+}
+#refreshBtn:hover {
+    background: #b50d1e;
+}
+#result {
+    margin-top: 20px;
+    font-weight: bold;
+    text-align: center;
+    color: #0078d7;
+}
+/* ...existing code... */
+#semCgpaInputs {
+    margin-top: 30px;
+    background: #f9f9f9;
+    padding: 15px 10px;
+    border-radius: 8px;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.05);
+    text-align: center;
+}
+.sem-cgpa-row {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 10px;
+    align-items: center;
+}
+.sem-cgpa-row label {
+    min-width: 50px;
+}
+.sem-cgpa-row input[type="text"] {
+    width: 60px;
+    padding: 5px;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+    text-align: center;
+}
+.fix{
+    height: 110px;
+    width: 100%;
+    background-color: skyblue;
+    border-radius: 10px;
+    text-align: center;
+}
+.fix strong{
+    font-size: 30px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+#refreshBtn{
+    margin-left: 700px;
+  margin-top: -500px;
+  font-size: 20px;
+}
+.fix p{
+    margin-top: -55px;
+}
+.oii{
+    margin-top:15px; margin-left: -50px;
+}
+.ll{
+    margin-left:150px; text-align: center;
+}
+/* ...existing code... */
+#overallPercentage {
+    width: 120px;
+    padding: 5px;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+    text-align: center;
+    margin-left: 10px;
+}
+/* ...existing code... */
+.oi{
+    margin-left: 70px;
+    margin-top: 20px;
+}
+#calcOverallBtn{
+    margin-top: -5px;
+    margin-left: 330px;
+}
+.share-buttons {
+    margin-top: 20px;
+    text-align: center;
+}
+.share-buttons button {
+    margin: 0 10px;
+    padding: 8px 18px;
+    border-radius: 4px;
+    border: none;
+    background: #25d366;
+    color: #fff;
+    font-weight: bold;
+    cursor: pointer;
+}
+.share-buttons button#sendEmailBtn {
+    background: #0072c6;
+}
+.share-buttons button:hover {
+    opacity: 0.85;
+}
+
+/* Dialog styles */
+.dialog {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    left: 0; top: 0; width: 100%; height: 100%;
+    background: rgba(0,0,0,0.4);
+}
+.dialog-content {
+    background: #fff;
+    margin: 10% auto;
+    padding: 30px 20px;
+    border-radius: 8px;
+    width: 300px;
+    position: relative;
+    text-align: center;
+}
+.dialog-content input[type="text"] {
+    width: 90%;
+    padding: 7px;
+    margin: 10px 0;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+}
+.dialog-content button {
+    background: #25d366;
+    color: #fff;
+    border: none;
+    padding: 8px 18px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+.dialog-content button:hover {
+    opacity: 0.85;
+}
+.close {
+    position: absolute;
+    right: 12px;
+    top: 8px;
+    font-size: 22px;
+    cursor: pointer;
+    color: #888;
+}
+.close:hover {
+    color: #000;
+}
+#sendToWhatsapp{
+    margin-left : -20px;
+}
+/* ...existing code... */
+
+/* Responsive styles */
+@media (max-width: 700px) {
+    .container {
+        max-width: 98vw;
+        padding: 10px 2vw;
+        font-size: 1em;
+    }
+    .sem-cgpa-row {
+        flex-direction: column;
+        gap: 5px;
+    }
+    .grade-input {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 5px;
+    }
+    .oi, .oii, .fix, .share-buttons {
+        width: 100%;
+        box-sizing: border-box;
+    }
+    .dialog-content {
+        width: 95vw;
+        min-width: unset;
+        padding: 20px 5vw;
+    }
+    label, .ll {
+        font-size: 1em;
+    }
+    input[type="text"], input[type="number"], select {
+        width: 100% !important;
+        min-width: 0;
+        box-sizing: border-box;
+    }
+    button {
+        width: 100%;
+        margin: 8px 0;
+    }
+}
+
+@media (max-width: 400px) {
+    h1, h3 {
+        font-size: 1.1em;
+    }
+    .dialog-content {
+        padding: 10px 2vw;
+    }
+}
+
+/* ...existing code... */
+/* ...existing code... */
+.dialog-content input[type="email"] {
+    width: 90%;
+    padding: 7px;
+    margin: 10px 0;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+}
+/* ...existing code... */
+#sendToEmail{
+    margin-left: -20px;
+}
+/* ...existing code... */
+.dialog-content input[type="email"] {
+    width: 90%;
+    padding: 6px;
+    margin: 10px 0;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+}
+/* ...existing code... */
+
+.ro{
+    margin-top:1000px;
+}
+.share-buttons{
+    margin-top: -900px;
+}
+#sendToEmail{
+    background-color: #0072c6;
+}
+#semester{
+    width: 120px;
+}
+.dialog-content{
+    text-align: center;
+    margin-top: 150px;
+}
+
+

@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>RK'S CGPA Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="fix">
+        <br>
+  <strong>RK'S CGPA Calculator </strong>
+          <br>
+          <button type="button" id="refreshBtn" class="re">Refresh</button>
+        <p> <br><br>Calculate Your CGPA'S Based on your Semester Grades </p>
+         
+    </div>
+    
+  
+    <div class="container">
+       
+        <h1><u>Calculate CGPA</u> </h1>
+        <form id="cgpaForm">
+            <div class="semester-input">
+                <label for="semester">Semester (1-8):</label>
+                <input type="number" id="semester" name="semester" min="1" max="8" required>
+            </div>
+            <div id="gradesContainer"></div>
+            <button type="submit">Calculate CGPA</button>
+            
+        </form>
+        <div id="result"></div>
+        <hr>
+        <div id="semCgpaInputs">
+            <h3>Semester CGPA Results</h3> <br>
+            <div class="sem-cgpa-row">
+                <label>Sem 1:</label><input type="text" id="sem1cgpa" readonly>
+                <label>Sem 2:</label><input type="text" id="sem2cgpa" readonly>
+                <label>Sem 3:</label><input type="text" id="sem3cgpa" readonly>
+                <label>Sem 4:</label><input type="text" id="sem4cgpa" readonly>
+            </div>
+            <div class="sem-cgpa-row">
+                <label>Sem 5:</label><input type="text" id="sem5cgpa" readonly>
+                <label>Sem 6:</label><input type="text" id="sem6cgpa" readonly>
+                <label>Sem 7:</label><input type="text" id="sem7cgpa" readonly>
+                <label>Sem 8:</label><input type="text" id="sem8cgpa" readonly>
+            </div>
+            </div>
+            <div  class="oii"><br> <br>
+                <button type="button" id="calcOverallBtn">Calculate Final CGPA <br> With %</button> <br> <br> <br>
+                <label  class="ll"> Your Total CGPA till  your input is:</label>
+                <input type="text" id="overallcgpa" readonly>
+                <!-- ...existing code... -->
+<div class="oi">
+
+    <label class="ll">Equivalent Percentage:</label>
+    <input type="text" id="overallPercentage" readonly>
+</div>
+<!-- ...existing code... -->
+            </div>
+        
+    </div>
+    <!-- ...existing code... -->
+
+
+
+<!-- WhatsApp Dialog -->
+<div class="ro">
+    <div id="whatsappDialog" class="dialog">
+    <div class="dialog-content">
+        <span class="close" id="closeDialog">&times;</span>
+        <h3>Send CGPA to WhatsApp</h3>
+        <label for="whatsappNumber">Mobile Number :</label>
+        <input type="text"   id="whatsappNumber" placeholder="XXXXXXXXXX">
+        <button type="button" id="sendToWhatsapp">Send</button>
+    </div>
+</div>
+<!-- ...existing code... -->
+
+</div>
+<div class="share-buttons">
+    <button type="button" id="sendWhatsappBtn">Send to WhatsApp</button>
+    <button type="button" id="sendEmailBtn">Send to Email</button>
+</div>  
+
+
+
+
+<!-- Email Dialog -->
+<div id="emailDialog" class="dialog" style="display:none;">
+    <div class="dialog-content">
+        <span class="close" id="closeEmailDialog" style="float:right;cursor:pointer;">&times;</span>
+        <h3>Send CGPA to Email</h3>
+        <label for="emailAddress">Email Address :</label>
+        <input type="email" id="emailAddress" placeholder="example@email.com">
+        <button type="button" id="sendToEmail">Send</button>
+    </div>
+</div>
+
+    <script src="script.js"></script>
+</body>
+</html>
